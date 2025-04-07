@@ -2,3 +2,5 @@
 
 [План работ](https://docs.google.com/spreadsheets/d/1IbJS6ymfFOQHqktxIRoHOhljQYRvxffwgiFFYtMfNzI/edit?gid=0#gid=0)
 
+[ТЗ](https://github.com/Secur1ty-21/yp-workshop-practice)
+
